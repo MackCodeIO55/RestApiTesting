@@ -1,0 +1,15 @@
+In Jenkins
+Build section 
+call "C:\Users\DELL\AppData\Roaming\npm\newman.cmd" run "PASTE_YOUR_NEW_URL_HERE"
+
+
+URL 
+newman run 
+
+------------------------------------------------------------------------------
+
+
+gitHub Remote URL
+
+https://github.com/MackCodeIO55/RestApiTesting.git
+
